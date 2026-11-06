@@ -42,6 +42,7 @@ export function Skills() {
       "Statistical Modeling",
       "Feature Engineering",
       "Model Evaluation",
+      "Survival Analysis",
       "Experimental Design",
       "A/B Testing",
       "NLP",
@@ -117,6 +118,7 @@ export function Skills() {
     items: [
       "MySQL",
       "PostgreSQL",
+      "DuckDB",
     ],
   },
   {
@@ -125,6 +127,7 @@ export function Skills() {
     items: [
       "Power BI",
       "Tableau",
+      "Plotly",
       "Excel",
       "Streamlit",
       "Flask",

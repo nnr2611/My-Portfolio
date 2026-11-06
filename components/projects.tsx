@@ -30,6 +30,14 @@ export function Projects() {
       githubUrl: "https://github.com/nnr2611/Agentic_Insurance",
     },
     {
+      title: "chatlab: Local-First Chat Export Analytics",
+      description:
+        "Python toolkit that turns message exports into one self-contained, multi-page HTML dashboard: reply and initiation behaviour, conversation lifetime (Kaplan-Meier), churn model, plus optional GPU topics, emotions and intent. Pluggable connectors map any source to a standard DuckDB schema; all analysis runs on your machine, with a share-safe mode that hashes names and drops text.",
+      image: "/images/chat-analytics.svg",
+      tags: ["Python", "DuckDB", "Plotly", "Survival Analysis", "Sentence Transformers", "Pytest"],
+      githubUrl: "https://github.com/nnr2611/chat-export-analytics",
+    },
+    {
       title: "MealPrep Deals",
       description:
         "Turns your recipe books into a weekly batch-cook plan priced against live Canadian flyer deals. Claude extracts recipes and drafts the plan, while cost, calories and the shopping list are computed in code, never by the LLM. FastAPI backend, deployable on Vercel.",
