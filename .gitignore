@@ -29,3 +29,24 @@ next-env.d.ts
 .env*
 # local archives
 *.zip
+
+# local Claude skills (not for git)
+/.claude/
+/.agents/
+skills-lock.json
+PRODUCT.md
+DESIGN.md
+/.impeccable/
+
+
+# kept locally, not part of the deployed site
+/.local/
+/components/ui/
+/components/animations/
+/components/theme-provider.tsx
+/components.json
+/hooks/
+/lib/
+/public/placeholder.svg
+/public/images/books_reading.jpeg
+/public/images/photography.jpg
