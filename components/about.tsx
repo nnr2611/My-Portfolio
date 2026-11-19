@@ -11,6 +11,12 @@ import { MaskedText } from "./masked-text"
 const linkCls =
   "text-foreground underline decoration-primary/50 underline-offset-4 transition-colors duration-300 hover:text-primary hover:decoration-primary"
 
+const profiles = [
+  { label: "GitHub", href: "https://github.com/nnr2611" },
+  { label: "Google Scholar", href: "https://scholar.google.ca/citations?user=a6fIFpMAAAAJ&hl=en" },
+  { label: "ORCID", href: "https://orcid.org/0009-0008-4079-3670" },
+]
+
 const lead =
   "I’m an AI Engineer with a background in Electrical and Computer Engineering, focused on intelligent systems for real-world sustainability and data-centric problems."
 
@@ -79,6 +85,23 @@ export function About() {
               <div className="absolute inset-0 bg-gradient-to-t from-background/50 via-transparent to-transparent" />
             </motion.div>
             </motion.div>
+
+            <Reveal delay={0.3}>
+              <ul className="mt-6 flex flex-wrap gap-2" aria-label="Profiles">
+                {profiles.map((p) => (
+                  <li key={p.label}>
+                    <a
+                      href={p.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-line h-10 px-4"
+                    >
+                      {p.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
           </div>
         </div>
 
